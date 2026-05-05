@@ -1,0 +1,2 @@
+# my-asset
+my-asset
